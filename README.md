@@ -11,7 +11,6 @@ Computer Science graduate (B.Tech, AI and Machine Learning) and co-author of two
   <a href="https://github.com/Cloudbed-invi/Sentiment-analysis-for-business-insights"><img src="./assets/card-sentiment.svg" width="49%" alt="Sentiment Analysis: Turns product reviews into business insights"></a>
   <a href="https://github.com/Cloudbed-invi/Hospital-Patient-Prediction"><img src="./assets/card-hospital.svg" width="49%" alt="Hospital Forecasting: Predicts daily patient arrivals and flags possible surges"></a>
   <a href="https://github.com/Cloudbed-invi/Firedetection-webapp-with-yolo"><img src="./assets/card-fire.svg" width="49%" alt="Fire Detection: Spots fire in images and video with a YOLO model"></a>
-  <a href="https://github.com/Cloudbed-invi/scooty-dash"><img src="./assets/card-iot.svg" width="49%" alt="Connected Scooter Dashboard: Reads live speed and distance from a scooter over Bluetooth"></a>
   <a href="https://github.com/Cloudbed-invi/CloudyDJ"><img src="./assets/card-dj.svg" width="49%" alt="Cloudy DJ: Experimental engine that analyses and mixes tracks"></a>
 </p>
 
@@ -26,4 +25,4 @@ Co-author, *2026*
 
 <img src="./assets/head-stack.svg" width="100%" alt="Stack">
 
-`Python` `TensorFlow` `YOLO` `OpenCV` `Pandas` `NumPy` `Flask` `Next.js` `Web Bluetooth` `Git` `Linux`
+`Python` `TensorFlow` `YOLO` `OpenCV` `Pandas` `NumPy` `Flask` `Next.js` `Git` `Linux`
