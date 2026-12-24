@@ -2,7 +2,7 @@
 
 Computer Science graduate (B.Tech, AI and Machine Learning) and co-author of two research papers. I like taking an idea all the way to something people can use.
 
-[Connect on LinkedIn](https://www.linkedin.com/in/sri-harsha-kota/)
+[LinkedIn](https://www.linkedin.com/in/sri-harsha-kota/) | [Google Scholar](https://scholar.google.com/citations?user=g5Ly0v4AAAAJ)
 
 <img src="./assets/head-projects.svg" width="100%" alt="Projects">
 
@@ -17,14 +17,15 @@ Computer Science graduate (B.Tech, AI and Machine Learning) and co-author of two
 
 <img src="./assets/head-research.svg" width="100%" alt="Research">
 
+**A Dual-Mode, Generative-Refined Framework for Real-Time and High-Accuracy Geospatial Pothole Monitoring**<br>
+M. Vijay, **Sri Harsha Kota**, Surya Narayana Pratap Daka, Saiteja Muvvala<br>
+*International Conference on Wireless Communications, Signal Processing and Networking (WiSPNET), IEEE, 2026*<br>
+[IEEE Xplore](https://ieeexplore.ieee.org/abstract/document/11489435/) | [Google Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=g5Ly0v4AAAAJ&citation_for_view=g5Ly0v4AAAAJ:u-x6o8ySG0sC)
+
 **A Physically-Aware Digital Twin for Proactive Stress Classification in Live Fish Transport**<br>
 M. Vijay, **Sri Harsha Kota**, Surya Narayana Pratap Daka, Saiteja Muvvala, Hanusha Kalari<br>
-*International Conference on Signal, Systems, and Computing for Next-Gen Automation (ICSSCNA), 2026, p. 230*<br>
-[Find on Google Scholar](https://scholar.google.com/scholar?q=%22A+Physically-Aware+Digital+Twin+for+Proactive+Stress+Classification+in+Live+Fish+Transport%22)
-
-**A Dual-Mode, Generative-Refined Framework for Real-Time and High-Accuracy Geospatial Pothole Monitoring**<br>
-Co-author, *2026*<br>
-[Find on Google Scholar](https://scholar.google.com/scholar?q=%22A+Dual-Mode%2C+Generative-Refined+Framework+for+Real-Time+and+High-Accuracy+Geospatial+Pothole+Monitoring%22)
+*International Conference on Signal, Systems, and Computing for Next-Gen Automation (ICSSCNA), IEEE, 2026*<br>
+[IEEE Xplore](https://ieeexplore.ieee.org/abstract/document/11547141/) | [Google Scholar](https://scholar.google.com/scholar?q=%22A+Physically-Aware+Digital+Twin+for+Proactive+Stress+Classification+in+Live+Fish+Transport%22)
 
 <img src="./assets/head-stack.svg" width="100%" alt="Stack">
 
